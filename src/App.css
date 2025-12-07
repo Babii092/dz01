@@ -1,0 +1,171 @@
+
+:root {
+  --gap: 16px;
+  --card-bg: #ffffff;
+  --muted: #666;
+  --page-padding: 20px;
+  --radius: 10px;
+}
+
+body {
+  font-family: Inter, Roboto, Arial, sans-serif;
+  background: #f6f8fb;
+  margin: 0;
+  color: #222;
+}
+
+.app-root {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: var(--page-padding);
+}
+
+.top-nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.nav-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+}
+.nav-btn:hover { transform: translateY(-1px); }
+.nav-btn.active {
+  border-color: #666;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.page {
+  background: transparent;
+  padding: 0;
+}
+
+.product-header {
+  margin-bottom: var(--gap);
+}
+.product-header h1 {
+  margin: 0 0 6px 0;
+}
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 14px;
+  box-shadow: 0 1px 4px rgba(15,15,15,0.04);
+  margin-bottom: 12px;
+}
+
+.product-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+  align-items: start;
+}
+
+.description-card {
+  min-height: 120px;
+}
+
+.features-section h2 { margin-top: 0; }
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media(min-width: 780px) {
+  .features-grid { grid-template-columns: 1fr 1fr; }
+}
+.feature-card .feature-title {
+  margin: 0 0 6px 0;
+}
+
+.product-footer {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.team-header {
+  margin-bottom: var(--gap);
+}
+.teams-list {
+  display: grid;
+  gap: 12px;
+}
+.team-card {
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff;
+  display: block;
+  box-shadow: 0 1px 6px rgba(10,10,10,0.03);
+  border-left: 8px solid transparent;
+}
+
+.team-blue { border-left-color: #3b82f6; }
+.team-purple { border-left-color: #8b5cf6; }
+.team-green { border-left-color: #10b981; }
+.team-orange { border-left-color: #f97316; }
+
+.team-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.team-name { margin: 0; }
+.team-desc { margin: 0; color: var(--muted); }
+
+.team-members {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 1fr;
+}
+@media(min-width: 720px) {
+  .team-members { grid-template-columns: repeat(3, 1fr); }
+}
+
+.member-card {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: #fbfdff;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #eef2f7;
+}
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: #e6eefc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #123;
+  flex-shrink: 0;
+}
+.member-info .member-name { margin: 0; }
+.member-role { margin: 4px 0; color: var(--muted); font-size: 14px; }
+.member-skills { margin: 0; font-size: 13px; color: #444; }
+
+.team-footer {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media(max-width: 780px) {
+  .product-details {
+    grid-template-columns: 1fr;
+  }
+}
